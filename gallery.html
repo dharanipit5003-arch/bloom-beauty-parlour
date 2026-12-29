@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Gallery | Bloom Beauty</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="font-['DM_Sans'] text-[#35252D]">
+
+  <!-- NAVBAR -->
+  <header class="bg-white sticky top-0 shadow-sm z-50">
+
+    <nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+      <!-- Logo -->
+      <a href="home.html">
+
+        <h1 class="font-['Playfair_Display'] text-3xl text-[#B95F7C]">
+          Bloom.
+        </h1>
+
+        <p class="text-[9px] tracking-[4px]">
+          BEAUTY STUDIO
+        </p>
+
+      </a>
+
+
+      <!-- Desktop Navigation -->
+      <div class="hidden md:flex items-center gap-6 text-sm font-semibold">
+
+        <a href="home.html" class="hover:text-[#B95F7C]">HOME</a>
+
+        <a href="about.html" class="hover:text-[#B95F7C]">ABOUT</a>
+
+        <a href="services.html" class="hover:text-[#B95F7C]">SERVICES</a>
+
+        <a href="pricing.html" class="hover:text-[#B95F7C]">PRICING</a>
+
+        <a href="gallery.html" class="text-[#B95F7C]">GALLERY</a>
+
+        <a href="contact.html" class="hover:text-[#B95F7C]">CONTACT</a>
+
+        <a href="appointment.html"
+          class="bg-[#B95F7C] text-white px-6 py-3 rounded-full">
+          BOOK NOW
+        </a>
+
+      </div>
+
+
+      <!-- Mobile Navigation -->
+      <details class="md:hidden relative">
+
+        <summary class="text-2xl cursor-pointer list-none">
+          ☰
+        </summary>
+
+        <div class="absolute right-0 top-12 bg-white shadow-lg rounded-xl p-6 w-52 grid gap-4 text-sm font-semibold">
+
+          <a href="home.html">HOME</a>
+
+          <a href="about.html">ABOUT</a>
+
+          <a href="services.html">SERVICES</a>
+
+          <a href="pricing.html">PRICING</a>
+
+          <a href="gallery.html" class="text-[#B95F7C]">GALLERY</a>
+
+          <a href="contact.html">CONTACT</a>
+
+          <a href="appointment.html">BOOK NOW</a>
+
+        </div>
+
+      </details>
+
+    </nav>
+
+  </header>
+
+
+  <!-- HERO SECTION -->
+  <section class="bg-[#FCEEF2] py-24 text-center px-6">
+
+    <p class="text-[#B95F7C] tracking-[5px] text-xs font-bold">
+      OUR BEAUTY WORLD
+    </p>
+
+    <h2 class="font-['Playfair_Display'] text-4xl md:text-6xl mt-5">
+      The Gallery
+    </h2>
+
+    <p class="text-gray-500 mt-5 max-w-xl mx-auto">
+      A collection of beautiful moments and little details.
+    </p>
+
+  </section>
+
+
+  <!-- GALLERY SECTION -->
+  <section class="max-w-7xl mx-auto px-6 py-20">
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+
+      <!-- IMAGE 1 -->
+      <div class="overflow-hidden rounded-2xl">
+
+        <img
+          class="w-full h-72 md:h-96 object-cover hover:scale-105 transition duration-500"
+          src="https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&w=800&q=80"
+          alt="Beauty salon">
+
+      </div>
+
+
+      <!-- IMAGE 2 -->
+      <div class="overflow-hidden rounded-2xl lg:mt-12">
+
+        <img
+          class="w-full h-72 md:h-96 object-cover hover:scale-105 transition duration-500"
+          src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80"
+          alt="Facial care">
+
+      </div>
+
+
+      <!-- IMAGE 3 -->
+      <div class="overflow-hidden rounded-2xl">
+
+        <img
+          class="w-full h-72 md:h-96 object-cover hover:scale-105 transition duration-500"
+          src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=80"
+          alt="Nail care">
+
+      </div>
+
+
+      <!-- IMAGE 4 -->
+      <div class="overflow-hidden rounded-2xl">
+
+        <img
+          class="w-full h-72 md:h-96 object-cover hover:scale-105 transition duration-500"
+          src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80"
+          alt="Hair styling">
+
+      </div>
+
+
+      <!-- IMAGE 5 -->
+      <div class="overflow-hidden rounded-2xl lg:mt-12">
+
+        <img
+          class="w-full h-72 md:h-96 object-cover hover:scale-105 transition duration-500"
+          src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=80"
+          alt="Makeup">
+
+      </div>
+
+
+      <!-- IMAGE 6 -->
+      <div class="overflow-hidden rounded-2xl">
+
+        <img
+          class="w-full h-72 md:h-96 object-cover hover:scale-105 transition duration-500"
+          src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=800&q=80"
+          alt="Beauty products">
+
+      </div>
+
+
+    </div>
+
+  </section>
+
+
+  <!-- BOOKING SECTION -->
+  <section class="bg-[#FCEEF2] py-16 text-center px-6">
+
+    <h2 class="font-['Playfair_Display'] text-3xl md:text-4xl">
+      Love what you see?
+    </h2>
+
+    <p class="text-gray-500 mt-4">
+      Visit our beauty studio and enjoy your special moment.
+    </p>
+
+    <a href="appointment.html"
+      class="inline-block mt-7 bg-[#B95F7C] text-white px-8 py-4 rounded-full hover:bg-[#35252D] transition">
+
+      BOOK YOUR VISIT
+
+    </a>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="bg-[#35252D] text-white text-center py-12 px-6">
+
+    <h2 class="font-['Playfair_Display'] text-3xl text-[#D989A0]">
+      Bloom.
+    </h2>
+
+    <p class="text-white/50 text-sm mt-3">
+      Chennai, Tamil Nadu · +91 98765 43210
+    </p>
+
+    <div class="flex justify-center flex-wrap gap-5 text-sm mt-6">
+
+      <a href="home.html">Home</a>
+
+      <a href="about.html">About</a>
+
+      <a href="services.html">Services</a>
+
+      <a href="pricing.html">Pricing</a>
+
+      <a href="appointment.html">Appointment</a>
+
+      <a href="contact.html">Contact</a>
+
+    </div>
+
+    <p class="text-white/40 text-xs mt-8">
+      © 2026 Bloom Beauty Studio. All Rights Reserved.
+    </p>
+
+  </footer>
+
+</body>
+</html>
